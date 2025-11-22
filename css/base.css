@@ -1,0 +1,85 @@
+/* ===============fonts================== */
+
+body {
+  background-color: var(--main-color);
+}
+/* ======================style================== */
+
+:root {
+  --main-color: #000;
+  --layer-color: #f9f6f6ca;
+  --sub-color: #f9f6f6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+  margin: 0;
+}
+
+.fs-10 {
+  font-size: 10px;
+}
+.fs-13 {
+  font-size: 13px;
+}
+
+.fs-14 {
+  font-size: 14px;
+}
+.fs-18 {
+  font-size: 18px;
+}
+.fs-90 {
+  font-size: 90px;
+}
+
+.py-20 {
+  padding-block: 20px;
+}
+
+.p-20 {
+  padding: 20px;
+}
+
+.py-30 {
+  padding-block: 30px;
+}
+
+.py-50 {
+  padding-block: 50px;
+}
+
+.py-70 {
+  padding-block: 70px;
+}
+
+.px-20 {
+  padding-inline: 20px;
+}
+
+.mb-14 {
+  margin-bottom: 14px;
+}
+
+.mb-20 {
+  margin-bottom: 20px;
+}
+
+.mb-70 {
+  margin-bottom: 70px;
+}
+
+a {
+  text-decoration: none;
+  cursor: pointer;
+}
+
+i,
+li {
+  cursor: pointer;
+}

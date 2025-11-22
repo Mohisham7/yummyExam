@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/base.css" />
+    <title>YuumyExam</title>
+  </head>
+  <body class="bg-black" data-bs-target="#navId" data-bs-spy="scroll">
+    <!--NavBar-->
+    <nav class="bg-white side-nav d-flex">
+      <div class="side-left p-4 d-flex flex-column justify-content-between">
+        <div class="links">
+          <ul class="list-unstyled d-flex flex-column gap-4">
+            <li class="text-capitalize">search</li>
+            <li class="text-capitalize">categories</li>
+            <li class="text-capitalize">Area</li>
+            <li class="text-capitalize">Ingredients</li>
+            <li class="text-capitalize">contact us</li>
+          </ul>
+        </div>
+        <div class="footer">
+          <div class="icon-wrapper">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-solid fa-globe"></i>
+          </div>
+          <div class="content">
+            <h6 class="fw-normal">Copyright Â© 2019 All Rights Reserved.</h6>
+          </div>
+        </div>
+      </div>
+      <div
+        class="side-right py-4 px-2 text-center d-flex flex-column justify-content-between"
+      >
+        <div class="img-wrapper">
+          <img src="images/logo.png" class="logo" alt="logo" />
+        </div>
+        <div class="toggle-wrapper">
+          <!-- <i class="fa-solid fa-xmark fa-2x "></i> -->
+          <i class="fa-solid fa-bars fa-2x menuIcon" id="openCloseIcon"></i>
+        </div>
+        <div class="share d-flex flex-column gap-2 align-items-center">
+          <i class="fa-solid fa-globe"></i>
+          <i class="fa-solid fa-share-nodes"></i>
+        </div>
+      </div>
+    </nav>
+    <!--Hero-->
+    <section class="hero">
+      <div class="container pt-5">
+        <div class="row rowData g-4"></div>
+      </div>
+    </section>
+    <!--Meal Details-->
+    <section id="mealDetailsSection" class="d-none container py-4"></section>
+    <!--search -->
+    <section id="searchSection" class="d-none">
+      <div class="container">
+        <div class="row py-4 g-4">
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control"
+              id="searchInputName"
+              placeholder="Search By Name"
+            />
+          </div>
+          <div class="col-md-6">
+            <input
+              type="text"
+              maxlength="1"
+              class="form-control"
+              id="searchInputLetter"
+              placeholder="Search By First Letter"
+            />
+          </div>
+        </div>
+        <div class="row rowData g-4"></div>
+      </div>
+    </section>
+    <!--categories -->
+    <section id="categorySection" class="d-none">
+      <div class="container">
+        <div class="row rowData g-4 py-4"></div>
+      </div>
+    </section>
+    <!--categories Details-->
+    <section id="categoryMealsSection" class="d-none">
+      <div class="container">
+        <div class="row rowData py-4 g-4"></div>
+      </div>
+    </section>
+    <!--Area -->
+    <section id="areaSection" class="d-none">
+      <div class="container">
+        <div class="row rowData py-4 g-4"></div>
+      </div>
+    </section>
+    <!--=Area Details-->
+    <section id="areaMealsSection" class="d-none">
+      <div class="container">
+        <div class="row rowData py-4 g-4"></div>
+      </div>
+    </section>
+    <!--Ingredients -->
+    <section id="ingredientSection" class="d-none">
+      <div class="container">
+        <div class="row rowData py-4 g-4"></div>
+      </div>
+    </section>
+    <!--Ingredients Details-->
+    <section id="ingredientMealsSection" class="d-none">
+      <div class="container">
+        <div class="row rowData py-4 g-4"></div>
+      </div>
+    </section>
+    <!--contact -->
+    <section
+      id="contactSection"
+      class="d-none min-vh-100 d-flex justify-content-center align-items-center"
+    >
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-md-6">
+            <input
+              type="text"
+              class="form-control input1"
+              id="contactInputName"
+              placeholder="Enter Your Name"
+            />
+            <div id="informName" class="alert alert-danger d-none">
+              Username should be 3–15 characters (letters, numbers, - or _)
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              type="email"
+              class="form-control input1"
+              id="contactInputEmail"
+              placeholder="Enter Your Email"
+            />
+            <div id="informEmail" class="alert alert-danger d-none">
+              Example: name@example.com
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              type="tel"
+              class="form-control input1"
+              id="contactInputPhone"
+              placeholder="Enter Your Phone"
+            />
+            <div id="informPhone" class="alert alert-danger d-none">
+              Please enter a valid phone number
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              type="number"
+              class="form-control input1"
+              id="contactInputAge"
+              placeholder="Enter Your Age"
+            />
+            <div id="informAge" class="alert alert-danger d-none">
+              Age must be a number between 1 and 120
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              type="password"
+              class="form-control input1"
+              id="contactInputPass"
+              placeholder="Enter Your Password"
+            />
+            <div id="informPass" class="alert alert-danger d-none">
+              Password must contain at least 8 characters, one uppercase, one
+              lowercase, and one number.
+            </div>
+          </div>
+          <div class="col-md-6">
+            <input
+              type="password"
+              class="form-control"
+              id="contactInputRepass"
+              placeholder="Repassword"
+            />
+            <div id="informRepass" class="alert alert-danger d-none">
+              Passwords do not match
+            </div>
+          </div>
+          <button
+            class="btn btn-outline-danger col-3 mx-auto"
+            disabled
+            id="submitBtn"
+          >
+            Submit
+          </button>
+        </div>
+      </div>
+    </section>
+    <!--Bootstrap js-->
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <!--main js-->
+    <script src="js/main.js"></script>
+  </body>
+</html>
